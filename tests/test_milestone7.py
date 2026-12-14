@@ -331,3 +331,15 @@ def test_a_broken_lookup_does_not_fail_the_day(engine):
     # download then fails with a temporary error, is retried, and the subject is found later
     assert download.download_pending(engine, client, workers=1)["failed"] == 1
     assert nightly.requeue_failed_downloads(engine) == 1
+
+
+def test_cli_missing_user_agent_is_a_plain_message(monkeypatch, capsys):
+    from secagent import cli, config
+    monkeypatch.delenv("SEC_USER_AGENT", raising=False)
+    config.get_settings.cache_clear()  # settings are cached; start clean so the check really runs
+    monkeypatch.setattr("secagent.sec_client.SecClient.get", lambda *a, **k: pytest.fail("network used"))
+    monkeypatch.setattr("secagent.config.load_dotenv", lambda *a, **k: None, raising=False)
+    assert cli.main(["daily", "--days", "1"]) == 2
+    err = capsys.readouterr().err
+    assert "Settings problem" in err and "SEC_USER_AGENT" in err and "Traceback" not in err
+    config.get_settings.cache_clear()

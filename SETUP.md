@@ -43,7 +43,8 @@ cd ~/Documents/sec-ownership-agent
 
 ## Step 3. Install the program's building blocks
 
-This takes a minute or two and prints a lot of text:
+Only do this once Step 1 shows Python 3.11 or higher. It takes a minute or two and prints a lot
+of text (a yellow `WARNING` about pip is normal):
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && cp .env.example .env
@@ -206,6 +207,7 @@ cd sec-ownership-agent && .venv/bin/pip install -q -r requirements.txt && .venv/
 | `No such file or directory: .venv/bin/python` | You are not in the project folder. Type `cd ~/Documents/sec-ownership-agent` and try again. If it still fails, redo Step 3. |
 | `SEC_USER_AGENT must be set` | Redo Step 4: your name and email are missing from `.env`. |
 | `command not found: python3` | Redo Step 1. |
+| `This program needs Python 3.11 or newer` | The `.venv` folder was made with an old Python. Do Step 1, then type `rm -rf .venv` and redo Step 3. |
 | Errors mentioning `403` or `429` from sec.gov | The SEC is asking you to slow down. Wait 10 minutes. Only run one command at a time. |
 | `another run holds ...` | The nightly job is already running. Wait for it to finish. |
 | Tests say `failed` | Something is broken. Copy the whole Terminal output and ask for help. |

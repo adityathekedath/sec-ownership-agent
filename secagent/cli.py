@@ -7,6 +7,8 @@ import json
 import logging
 import sys
 
+from secagent.config import ConfigError
+
 from datetime import date, datetime
 
 from sqlalchemy import func, select
@@ -208,7 +210,12 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     args = build_parser().parse_args(argv)
-    return int(args.func(args))
+    try:
+        return int(args.func(args))
+    except ConfigError as exc:  # a settings problem: say so plainly, no Python traceback
+        print(f"Settings problem: {exc}\nFix it in the .env file in the project folder (SETUP.md, Step 4).",
+              file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":
