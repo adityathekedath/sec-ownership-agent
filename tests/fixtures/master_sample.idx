@@ -1,0 +1,15 @@
+Description:           Daily Index of EDGAR Dissemination Feed by Company Name
+Last Data Received:    February 13, 2025
+Comments:              webmaster@sec.gov
+Anonymous FTP:         ftp://ftp.sec.gov/edgar/
+ 
+ 
+ 
+ 
+CIK|Company Name|Form Type|Date Filed|File Name
+--------------------------------------------------------------------------------
+320193|APPLE INC|SCHEDULE 13G/A|20250213|edgar/data/320193/0001104659-25-012345.txt
+102909|VANGUARD GROUP INC|SCHEDULE 13G/A|20250213|edgar/data/102909/0001104659-25-012345.txt
+320193|APPLE INC|4|20250213|edgar/data/320193/0000320193-25-000010.txt
+789019|MICROSOFT CORP|DEF 14A|2025-02-13|edgar/data/789019/0001193125-25-000111.txt
+999999|SOMEONE ELSE|10-K|20250213|edgar/data/999999/0000999999-25-000001.txt

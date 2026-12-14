@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/schedule13g" xmlns:com="http://www.sec.gov/edgar/common">
+  <headerData><submissionType>SCHEDULE 13G</submissionType></headerData>
+  <formData>
+    <coverPageHeader>
+      <securitiesClassTitle>Class A Common Stock</securitiesClassTitle>
+      <eventDateRequiresFilingThisStatement>09/30/2025</eventDateRequiresFilingThisStatement>
+      <issuerInfo><issuerCik>0000000001</issuerCik><issuerName>Acme Holdings, Inc.</issuerName><issuerCusip>000000000</issuerCusip></issuerInfo>
+    </coverPageHeader>
+    <coverPageHeaderReportingPersonDetails>
+      <reportingPersonName>Example Capital Management LLC</reportingPersonName>
+      <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedNumberOfShares>
+        <soleVotingPower>1000</soleVotingPower><sharedVotingPower>0</sharedVotingPower>
+        <soleDispositivePower>1500</soleDispositivePower><sharedDispositivePower>0</sharedDispositivePower>
+      </reportingPersonBeneficiallyOwnedNumberOfShares>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>1,500,000</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+      <classPercent>6.2</classPercent>
+      <typeOfReportingPerson>IA</typeOfReportingPerson>
+    </coverPageHeaderReportingPersonDetails>
+    <coverPageHeaderReportingPersonDetails>
+      <reportingPersonName>Jane Q. Example</reportingPersonName>
+      <citizenshipOrOrganization>US</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>1500000</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <classPercent>6.2</classPercent>
+      <typeOfReportingPerson>IN</typeOfReportingPerson>
+    </coverPageHeaderReportingPersonDetails>
+    <signatureInformation><reportingPersonName>Example Capital Management LLC</reportingPersonName>
+      <signatureDetails><signature>/s/ Jane Q. Example</signature></signatureDetails></signatureInformation>
+  </formData>
+</edgarSubmission>

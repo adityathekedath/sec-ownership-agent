@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/schedule13g" xmlns:com="http://www.sec.gov/edgar/common">
+<headerData>
+<submissionType>SCHEDULE 13G/A</submissionType>
+<filerInfo>
+<filer>
+<filerCredentials>
+<cik>0001219112</cik>
+<ccc>XXXXXXXX</ccc>
+</filerCredentials>
+</filer>
+<liveTestFlag>LIVE</liveTestFlag>
+
+
+
+</filerInfo>
+</headerData>
+<formData>
+<coverPageHeader>
+<amendmentNo>44</amendmentNo>
+<securitiesClassTitle>Common Stock</securitiesClassTitle>
+<eventDateRequiresFilingThisStatement>12/31/2024</eventDateRequiresFilingThisStatement>
+<issuerInfo>
+<issuerCik>0000104169</issuerCik>
+<issuerName>Walmart Inc.</issuerName>
+<issuerCusip>931142103</issuerCusip>
+<issuerPrincipalExecutiveOfficeAddress>
+<com:street1>702 S.W. 8th Street</com:street1>
+<com:city>Bentonville</com:city>
+<com:stateOrCountry>AR</com:stateOrCountry>
+<com:zipCode>72716</com:zipCode>
+</issuerPrincipalExecutiveOfficeAddress>
+</issuerInfo>
+<designateRulesPursuantThisScheduleFiled>
+<designateRulePursuantThisScheduleFiled>Rule 13d-1(d)</designateRulePursuantThisScheduleFiled>
+</designateRulesPursuantThisScheduleFiled>
+</coverPageHeader>
+<coverPageHeaderReportingPersonDetails>
+
+<reportingPersonName>WALTON S ROBSON</reportingPersonName>
+<memberGroup>a</memberGroup>
+<citizenshipOrOrganization>X1</citizenshipOrOrganization>
+<reportingPersonBeneficiallyOwnedNumberOfShares>
+<soleVotingPower>7029557</soleVotingPower>
+<sharedVotingPower>0</sharedVotingPower>
+<soleDispositivePower>7029557</soleDispositivePower>
+<sharedDispositivePower>0</sharedDispositivePower>
+</reportingPersonBeneficiallyOwnedNumberOfShares>
+<reportingPersonBeneficiallyOwnedAggregateNumberOfShares>7029557</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+<aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+<classPercent>0.09</classPercent>
+<typeOfReportingPerson>IN</typeOfReportingPerson>
+<comments>For additional information regarding rows 5 through 9, see Exhibit 1 and the footnotes thereto.</comments>
+</coverPageHeaderReportingPersonDetails>
+<coverPageHeaderReportingPersonDetails>
+
+<reportingPersonName>John T. Walton Estate Trust</reportingPersonName>
+<memberGroup>a</memberGroup>
+<citizenshipOrOrganization>X1</citizenshipOrOrganization>
+<reportingPersonBeneficiallyOwnedNumberOfShares>
+<soleVotingPower>0</soleVotingPower>
+<sharedVotingPower>0</sharedVotingPower>
+<soleDispositivePower>0</soleDispositivePower>
+<sharedDispositivePower>0</sharedDispositivePower>
+</reportingPersonBeneficiallyOwnedNumberOfShares>
+<reportingPersonBeneficiallyOwnedAggregateNumberOfShares>0</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+<aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+<classPercent>0</classPercent>
+<typeOfReportingPerson>OO</typeOfReportingPerson>
+<comments>For additional information regarding rows 5 through 9, see Exhibit 1 and the footnotes thereto.</comments>
+</coverPageHeaderReportingPersonDetails>
+<coverPageHeaderReportingPersonDetails>
+
+<reportingPersonName>Jim C. Walton</reportingPersonName>
+<memberGroup>a</memberGroup>
+<citizenshipOrOrganization>X1</citizenshipOrOrganization>
+<reportingPersonBeneficiallyOwnedNumberOfShares>
+<soleVotingPower>31521372</soleVotingPower>
+<sharedVotingPower>0</sharedVotingPower>
+<soleDispositivePower>31521372</soleDispositivePower>
+<sharedDispositivePower>0</sharedDispositivePower>
+</reportingPersonBeneficiallyOwnedNumberOfShares>
+<reportingPersonBeneficiallyOwnedAggregateNumberOfShares>31521372</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+<aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+<classPercent>0.39</classPercent>
+<typeOfReportingPerson>IN</typeOfReportingPerson>
+<comments>For additional information regarding rows 5 through 9, see Exhibit 1 and the footnotes thereto.</comments>
+</coverPageHeaderReportingPersonDetails>
+<coverPageHeaderReportingPersonDetails>
+
+<reportingPersonName>Alice L. Walton</reportingPersonName>
+<memberGroup>a</memberGroup>
+<citizenshipOrOrganization>X1</citizenshipOrOrganization>
+<reportingPersonBeneficiallyOwnedNumberOfShares>
+<soleVotingPower>20245740</soleVotingPower>
+<sharedVotingPower>0</sharedVotingPower>
+<soleDispositivePower>20245740</soleDispositivePower>
+<sharedDispositivePower>0</sharedDispositivePower>
+</reportingPersonBeneficiallyOwnedNumberOfShares>
+<reportingPersonBeneficiallyOwnedAggregateNumberOfShares>20245740</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+<aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+<classPercent>0.25</classPercent>
+<typeOfReportingPerson>IN</typeOfReportingPerson>
+<comments>For additional information regarding rows 5 through 9, see Exhibit 1 and the footnotes thereto.</comments>
+</coverPageHeaderReportingPersonDetails>
+<items>
+<item1>
+<issuerName>Walmart Inc.</issuerName>
+<issuerPrincipalExecutiveOfficeAddress>702 S.W. 8th Street, Bentonville, Arkansas, 72716</issuerPrincipalExecutiveOfficeAddress>
+</item1>
+<item2>
+<filingPersonName>S. Robson Walton;&#13;
+John T. Walton Estate Trust;&#13;
+Jim C. Walton; and&#13;
+Alice L. Walton</filingPersonName>
+<principalBusinessOfficeOrResidenceAddress>The principal business office of each person named in Item 2(a) above is P.O. Box 1860, Bentonville, Arkansas 72712.</principalBusinessOfficeOrResidenceAddress>
+<citizenship>Each individual filing this Schedule 13G is a citizen of the United States. The John T. Walton Estate Trust is subject to and governed by United States Federal and State laws.</citizenship>
+</item2>
+<item3>
+<notApplicableFlag>Y</notApplicableFlag>
+</item3>
+<item4>
+<amountBeneficiallyOwned>See Exhibit 1 hereto.</amountBeneficiallyOwned>
+<classPercent>See Exhibit 1 hereto.</classPercent>
+<numberOfSharesPersonHas>
+<solePowerOrDirectToVote>See Exhibit 1 hereto.</solePowerOrDirectToVote>
+<sharedPowerOrDirectToVote>See Exhibit 1 hereto.</sharedPowerOrDirectToVote>
+<solePowerOrDirectToDispose>See Exhibit 1 hereto.</solePowerOrDirectToDispose>
+<sharedPowerOrDirectToDispose>See Exhibit 1 hereto.</sharedPowerOrDirectToDispose>
+</numberOfSharesPersonHas>
+</item4>
+<item5>
+<notApplicableFlag>N</notApplicableFlag>
+<classOwnership5PercentOrLess>Y</classOwnership5PercentOrLess>
+</item5>
+<item6>
+<notApplicableFlag>N</notApplicableFlag>
+<ownershipMoreThan5PercentOnBehalfOfAnotherPerson>As a result of the events described in Exhibit 1 - Item 4 hereto, Walton Enterprises, LLC and Walton Family Holdings Trust have the right to receive or the power to direct the receipt of dividends from, or the proceeds from the sale of, the shares beneficially owned by each such entity.</ownershipMoreThan5PercentOnBehalfOfAnotherPerson>
+</item6>
+<item7>
+<notApplicableFlag>Y</notApplicableFlag>
+</item7>
+<item8>
+<notApplicableFlag>N</notApplicableFlag>
+<identificationAndClassificationOfGroupMembers>See Exhibit 1 - Item 8 hereto.</identificationAndClassificationOfGroupMembers>
+</item8>
+<item9>
+<notApplicableFlag>N</notApplicableFlag>
+<groupDissolutionNotice>See Exhibit 1 - Item 9 hereto.</groupDissolutionNotice>
+</item9>
+<item10>
+<notApplicableFlag>Y</notApplicableFlag>
+</item10>
+</items>
+<exhibitInfo>Exhibit 1 - Additional Information</exhibitInfo>
+<signatureInformation>
+<reportingPersonName>WALTON S ROBSON</reportingPersonName>
+<signatureDetails>
+<signature>/s/ S. Robson Walton</signature>
+<title>S. Robson Walton</title>
+<date>01/31/2025</date>
+</signatureDetails>
+</signatureInformation>
+<signatureInformation>
+<reportingPersonName>John T. Walton Estate Trust</reportingPersonName>
+<signatureDetails>
+<signature>/s/ S. Robson Walton</signature>
+<title>S. Robson Walton in his capacity as cotrustee of the John T. Walton Estate Trust</title>
+<date>01/31/2025</date>
+</signatureDetails>
+<signatureDetails>
+<signature>/s/ Jim C. Walton</signature>
+<title>Jim C. Walton in his capacity as cotrustee of the John T. Walton Estate Trust</title>
+<date>01/31/2025</date>
+</signatureDetails>
+<signatureDetails>
+<signature>/s/ Alice L. Walton</signature>
+<title>Alice L. Walton in her capacity as cotrustee of the John T. Walton Estate Trust</title>
+<date>01/31/2025</date>
+</signatureDetails>
+</signatureInformation>
+<signatureInformation>
+<reportingPersonName>Jim C. Walton</reportingPersonName>
+<signatureDetails>
+<signature>/s/ Jim C. Walton</signature>
+<title>Jim C. Walton</title>
+<date>01/31/2025</date>
+</signatureDetails>
+</signatureInformation>
+<signatureInformation>
+<reportingPersonName>Alice L. Walton</reportingPersonName>
+<signatureDetails>
+<signature>/s/ Alice L. Walton</signature>
+<title>Alice L. Walton</title>
+<date>01/31/2025</date>
+</signatureDetails>
+</signatureInformation>
+</formData>
+
+</edgarSubmission>

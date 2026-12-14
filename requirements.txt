@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+sqlalchemy>=2
+python-dotenv
+anthropic  # only needed when LLM_PROVIDER=anthropic (and for its tests)
+fastapi
+uvicorn
+pytest
+httpx

@@ -1,0 +1,79 @@
+Principal Shareholders
+
+This table lists all entities that are the beneficial owner of more than 5% of Microsoft common stock.
+
+Name | Amount and Nature of Beneficial Ownership as of 09/30/2026 | Percent of Class to be Voted During the Meeting
+Vanguard Capital Management LLC 100 Vanguard Blvd., Malvern, PA 19355 | 555,988,240¹ | 7.48%
+BlackRock, Inc. 50 Hudson Yards, New York, NY 10001 | 540,020,228² | 7.30%
+
+(1) | All information about Vanguard Capital Management LLC is based on a Schedule 13G filed with the SEC on April 30, 2026. The Vanguard Group, Inc. reported that it has sole voting power with respect to 73,430,154 shares of common stock, sole dispositive power with respect to 555,988,240 shares of common stock, and no shared voting power or shared dispositive power.
+
+(2) | All information about BlackRock, Inc. is based on a Schedule 13G/A filed with the SEC on February 13, 2024. BlackRock, Inc. reported that it has sole voting power with respect to 487,219,696 shares of common stock, sole dispositive power with respect to 540,020,228 shares of common stock, and no shared voting or shared dispositive power.
+
+2026 PROXY STATEMENT | 61
+
+Table of Contents
+
+1 | BOARD OF DIRECTORS AND GOVERNANCE | 2 | NAMED EXECUTIVE OFFICER COMPENSATION | 3 | AUDIT AND FINANCE COMMITTEE MATTERS | 4 | PROPOSALS TO BE VOTED ON DURING THE MEETING | 5 | INFORMATION ABOUT THE MEETING
+
+Stock Ownership Information
+
+As of September 30, 2026, this table describes the number of shares of our common stock beneficially owned, and the additional underlying shares or stock units held, by each director, director nominee, Named Executive, and all directors and executive officers as a group, together with additional underlying shares or stock units as described in Notes 2 through 4 to the table.
+
+In computing the number and percentage of shares beneficially owned by each person under the Common Stock column below, we have included any shares of our common stock that could be acquired within 60 days of September 30, 2026, by exercising options, vesting SAs, or receiving shares credited under the Deferred Compensation Plan for Non-Employee Directors. These shares, however, are not counted in computing the percentage ownership of any other person.
+
+Beneficial Ownership | Additional Underlying Shares or Stock Units 3,4 | Total 5
+Name | Common Stock 1,2 | Percent of Common Stock
+John Collison | 0 | * | 0 | 0
+Carmine Di Sibio | 498 | * | 0 | 498
+Reid G. Hoffman | 15,905 | 6 | * | 17,182 | 33,087
+Hugh F. Johnston | 8,220 | 7 | * | 1,884 | 10,104
+Teri L. List | 26,338 | 8 | * | 0 | 26,338
+Catherine MacGregor | 0 | * | 2,389 | 2,389
+Mark A. L. Mason | 1,675 | * | 427 | 2,102
+Sandra E. Peterson | 31,911 | * | 0 | 31,911
+Penny S. Pritzker | 26,550 | 9 | * | 0 | 26,550
+John David Rainey | 5,886 | * | 0 | 5,886
+Charles W. Scharf | 45,691 | 10 | * | 0 | 45,691
+John W. Stanton | 87,801 | 11 | * | 0 | 87,801
+Emma N. Walmsley | 9,913 | * | 1,390 | 11,303
+Satya Nadella | 918,226 | 12 | * | 0 | 918,226
+Amy E. Hood | 459,226 | * | 67,053 | 526,279
+Judson B. Althoff | 74,442 | * | 66,725 | 141,167
+Takeshi Numoto | 32,191 | * | 11,569 | 43,760
+Bradford L. Smith | 372,454 | * | 29,077 | 401,531
+Directors and Executive Officers as a Group (18 people) | 2,139,607 | 13 | * | N/A | N/A
+
+* | Less than 1%
+
+(1) | Beneficial ownership represents sole voting and investment power.
+
+(2) | For directors, includes shares credited under the Deferred Compensation Plan for Non-Employee Directors that may be distributable within 60 days of September 30, 2026: Mr. Di Sibio, 138; Mr. Johnston, 470; Ms. List, 23,117; Ms. Peterson, 26,511; Ms. Pritzker, 14,550; and Mr. Rainey, 422.
+
+(3) | For directors, includes shares credited under the Deferred Compensation Plan for Non-Employee Directors not beneficially owned because they are not payable within 60 days following termination of Board service: Mr. Hoffman, 17,182; Mr. Johnston, 1,884; Ms. MacGregor, 2,389; Mr. Mason, 427; and Ms. Walmsley, 1,390.
+
+(4) | For Named Executives, includes unvested SAs not beneficially owned because they do not vest within 60 days of September 30, 2026.
+
+(5) | For Named Executives, excludes unvested PSA shares not beneficially owned that would vest if an Executive Officer retired from Microsoft.
+
+(6) | Includes 15,905 shares held by a family trust.
+
+(7) | Excludes 68 shares held by a family trust, to which Mr. Johnston disclaims beneficial ownership.
+
+(8) | Includes 3,221 shares held by a family trust.
+
+(9) | Includes 12,000 shares held by a family trust.
+
+(10) | Includes 525 shares held by a family trust.
+
+(11) | Includes 3,622 shares held by a family trust.
+
+(12) | Includes an aggregate of 431,464 shares held by Grantor Retained Annuity Trusts.
+
+(13) | Includes 65,208 shares credited under the Deferred Compensation Plan for Non-Employee Directors that may be distributable within 60 days of September 30, 2026.
+
+62
+
+Table of Contents
+
+1 | BOARD OF DIRECTORS AND GOVERNANCE | 2 | NAMED EXECUTIVE OFFICER COMPENSATION | 3 | AUDIT AND FINANCE COMMITTEE MATTERS | 4 | PROPOSALS TO BE VOTED ON DURING THE MEETING | 5 | INFORMATION ABOUT THE MEETING

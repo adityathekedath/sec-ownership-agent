@@ -1,0 +1,167 @@
+Ownership of Securities
+
+The following table sets forth certain information regarding the beneficial ownership of Tesla’s common stock, as of September 30, 2026, for the following:
+
+•
+
+Each person (or group of affiliated persons) who is known by us to beneficially own 5% of the outstanding shares of our common stock;
+
+•
+
+Each of our current non-employee directors;
+
+•
+
+Each of our current executive officers named in the 2025 Summary Compensation Table of this proxy statement; and
+
+•
+
+All current directors and executive officers of Tesla as a group.
+
+In computing the number of shares of common stock beneficially owned by a person and the percentage ownership of that person, we deemed to be outstanding all shares of common stock subject to options or other convertible securities held by that person or entity that are currently exercisable or exercisable within 60 days of September 30, 2026. We did not deem these shares outstanding, however, for the purpose of computing the percentage ownership of any other person. Applicable percentage ownership is based on 3,952,648,559 shares of Tesla’s common stock outstanding at September 30, 2026.
+
+Unless otherwise indicated, all persons named below can be reached at Tesla, Inc., 1 Tesla Road, Austin, Texas 78725.
+
+Beneficial Owner Name | Shares
+
+Beneficially
+
+Owned | Percentage
+
+of Shares
+
+Beneficially
+
+Owned (1)
+5% Shareholders
+Elon Musk (2) | 699,580,882 | 19.8 %
+Vanguard Capital Management (3) | 210,796,512 | 5.3 %
+NEOs & Directors
+Elon Musk (2) | 699,580,882 | 19.8 %
+Vaibhav Taneja (4) | 1,499,490 | *
+Tom Zhu (5) | 2,263,273 | *
+Robyn Denholm (6) | 134,387 | *
+Ira Ehrenpreis | 855,394 | *
+Joe Gebbia | 4,111 | *
+Jack Hartung | — | *
+James Murdoch (7) | 734,306 | *
+Kimbal Musk (8) | 1,376,373 | *
+JB Straubel | — | *
+Kathleen Wilson-Thompson | 48,399 | *
+All current executive officers and directors as a group (11 persons) (9) | 706,496,615 | 20.0 %
+
+*
+
+Represents beneficial ownership of less than 1%.
+
+(1)
+
+Unless specified in the footnotes below, no adjustments have been made to the shares outstanding for purposes of calculating the beneficial ownership percentages included in this table.
+
+68 2026 Proxy Statement
+
+Table of Contents
+
+(2)
+
+Includes (i) 413,152,109 shares held of record by the Elon Musk Revocable Trust dated July 22, 2003; and (ii) 286,428,773 shares of restricted stock that were issued to Mr. Musk upon exercise of the 2018 CEO Performance Award and are subject to a service-based forfeiture condition in accordance with the terms of the Implementation Agreement, but are otherwise issued and outstanding and carry voting rights that may be exercised by Mr. Musk. Amounts do not include 423,743,904 shares of restricted stock granted to Mr. Musk pursuant to the 2025 CEO Performance Award, which shares are subject to a voting agreement (the “Voting Agreement”) and over which an irrevocable proxy has been given to Tesla’s corporate secretary to vote the shares proportionately to the votes of all shares of the Company other than the Unearned Shares, including shares otherwise owned by Mr. Musk, in accordance with the terms of the Voting Agreement. As such, Mr. Musk does not have dispositive or voting control over these shares. Corresponding adjustments have been made to the shares outstanding for purposes of calculating the percentage of shares beneficially owned by Mr. Musk. Includes 207,498,721 shares pledged as collateral to secure certain personal indebtedness.
+
+(3)
+
+Includes shares beneficially owned by Vanguard Capital Management, of which Vanguard Capital Management has sole voting power over 27,945,729 shares and sole dispositive power over 210,796,512 shares. The address for Vanguard Capital Management is 100 Vanguard Blvd., Malvern, PA 19355. The foregoing information is based solely on Schedule 13G of Vanguard Capital Management filed on April 30, 2026, which we have no reason to believe is incomplete or inaccurate and on which we are relying pursuant to applicable SEC regulations.
+
+(4)
+
+Includes (i) 111,000 shares held by grantor retained annuity trusts and (ii) 1,362,518 shares issuable upon exercise of options exercisable within 60 days after September 30, 2026.
+
+(5)
+
+Includes (i) 47,600 shares held by Magical Blake Global Limited and (ii) 2,195,673 shares issuable upon exercise of options exercisable within 60 days after September 30, 2026.
+
+(6)
+
+Includes 49,387 shares issuable upon exercise of options exercisable within 60 days after September 30, 2026.
+
+(7)
+
+Includes (i) 577,031 shares held by JRM Revocable Trust and (ii) 157,275 shares held by the Seven Hills Trust.
+
+(8)
+
+Includes 1,376,373 shares pledged as collateral to secure certain personal indebtedness.
+
+(9)
+
+Includes 3,607,578 shares issuable upon exercise of options held by our current executive officers and directors within 60 days after September 30, 2026. Excludes 423,743,904 shares of restricted stock granted to Mr. Musk pursuant to the 2025 CEO Performance Award. See note (2) above for more information. Corresponding adjustments have been made to the shares outstanding for purposes of calculating the percentage of shares beneficially owned by all current executive officers and directors as a group.
+
+2026 Proxy Statement 69
+
+Table of Contents
+
+Audit-Related Matters
+
+Audit Committee
+
+Members
+
+ROBYN DENHOLM (CHAIR)
+
+JOE GEBBIA
+
+JACK HARTUNG
+
+JAMES MURDOCH
+
+Composition
+
+Our Audit Committee is composed of four directors: Robyn Denholm (Chair), Joe Gebbia, Jack Hartung and James Murdoch. The Audit Committee is comprised solely of directors who satisfy applicable independence and other requirements under Nasdaq listing standards and applicable securities laws. The Board has determined that each of Ms. Denholm and Mr. Hartung is an “audit committee financial expert” as defined in the rules of the SEC.
+
+Oversight
+
+The Audit Committee assists the Board in fulfilling its responsibilities by:
+
+•
+
+Providing oversight, recommendations, and under specified thresholds, approvals, regarding significant financial matters and investment practices, including any material acquisitions and divestitures;
+
+•
+
+Monitoring the integrity of Tesla’s financial statements and Tesla’s compliance with legal and regulatory requirements as they relate to financial statements or accounting matters; and
+
+•
+
+Reviewing the adequacy and effectiveness of Tesla’s internal control policies and procedures in addition to Tesla’s risk management, data privacy, data security and SI.
+
+In addition to overseeing key risks in the areas of data security and privacy, crisis risk management, ethics and compliance, and sustainability, as discussed below, the Audit Committee is also responsible for overseeing risks in other areas of our business and operations.
+
+Additional Key Objectives
+
+Data Security
+
+The Audit Committee is responsible for reviewing the adequacy and effectiveness of Tesla’s policies and practices with respect to data security risk exposures, and providing oversight over Tesla’s data security policies and monitoring programs. The Audit Committee receives regular updates from senior management, including our Chief Information Officer, on data security risk reviews of Tesla’s key business segments and products, procedures to assess and address data security risk and the effectiveness of data security technologies and solutions deployed internally.
+
+Data Privacy
+
+Privacy is integral to our business and Tesla is committed to the protection of the personal data which it processes as part of its business and on behalf of customers. We have established a robust global privacy program with oversight by executive management, an independent Data Protection Officer for our European regulated entities, and, at the Board level, our Audit Committee. Our governance and accountability measures promote core principles of data privacy, while the collaborative effort between our Information Security Team and Legal Team enables us to meet our regulatory requirements and demonstrate compliance. For more information on our data privacy policies and principles, please refer to the Privacy, Security and AI section of our 2025 Impact Report.
+
+70 2026 Proxy Statement
+
+Table of Contents
+
+Crisis Risk Management
+
+In response to extraordinary events, the Audit Committee receives regular updates from senior management.
+
+Ethics
+
+The Audit Committee has oversight of Tesla’s compliance with legal, regulatory and ethical compliance programs. The Audit Committee has established procedures for the receipt, retention and treatment of complaints about accounting, internal controls over financial reporting or audit matters, and procedures for the confidential, anonymous submission by employees of concerns regarding questionable accounting or audit matters. We encourage employees and third parties to report concerns about our internal controls over financial reporting, auditing matters or any other ethical wrongdoing. To report such a concern, please visit https://digitalassets.tesla.com/tesla-contents/image/upload/ Business_Code_Of_Ethics where you will find various reporting options.
+
+Sustainability
+
+The Audit Committee is responsible for reviewing and discussing the assessment of the Company’s annual Impact Report, and, as deemed appropriate, other sustainability-related disclosures.
+
+Selection & Oversight of External Auditor
+
+The Audit Committee appoints, compensates, oversees and manages Tesla’s relationship with its independent registered public accounting firm, which reports directly to the Audit Committee. In selecting PricewaterhouseCoopers LLP as the Company’s independent registered public accounting firm, the Audit Committee annually evaluates the firm’s qualifications and performance; the quality and candor of its communications with the Audit Committee and the Company; independence and integrity; efficiency and the appropriateness of fees; benefits of audit firm or lead partner rotations; and the comprehensiveness of evaluations of internal controls. The Audit Committee also considers the relative costs, benefits, challenges and other potential impacts of selecting a different independent public accounting firm.
+
+In reviewing and approving audit and non-audit service fees, the Audit Committee considers a number of factors, including the scope and quality of work, as well as an assessment of the impact on auditor independence of non-audit fees and services. During the course of the fiscal year, the Audit Committee is given regular updates regarding audit-related and non-audit-related fees.
